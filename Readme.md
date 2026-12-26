@@ -19,9 +19,9 @@ A beginner-friendly C++ console application that records student marks and calcu
 | Average | Grade |
 |---|---|
 | 90–100 | A |
-| 75–89.99 | B |
-| 60–74.99 | C |
-| 50–59.99 | D |
+| 75–89 | B |
+| 60–74 | C |
+| 50–59 | D |
 | Below 50 | F |
 
 ## How to Compile
